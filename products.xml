@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE products SYSTEM "products.dtd">
+
+<?xml-stylesheet type="text/xsl" href="products.xslt"?>
+
+<products>
+
+    <product category="Mobile">
+        <name>iPhone 14</name>
+        <brand>Apple</brand>
+        <price currency="INR">80000</price>
+    </product>
+
+    <product category="Laptop">
+        <name>Dell Inspiron</name>
+        <brand>Dell</brand>
+        <price currency="INR">60000</price>
+    </product>
+
+    <product category="Accessories">
+        <name>Wireless Earbuds</name>
+        <brand>Boat</brand>
+        <price currency="INR">2500</price>
+    </product>
+
+</products>
